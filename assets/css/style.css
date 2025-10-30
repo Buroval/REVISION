@@ -1,0 +1,27 @@
+h1 {
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2rem;
+
+    height: ;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: rgb(238, 203, 203);
+}
+
+img {
+    background-color: white;
+    height: 200px;
+    /* width: 200px; */
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    text-transform: uppercase;
+
+}
