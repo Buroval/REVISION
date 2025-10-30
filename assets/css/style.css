@@ -24,12 +24,12 @@ nav {
     background-color: rgb(238, 238, 187);
     size: 100%;
     border: 10px solid rgb(214, 214, 102);
-    height: 12rem;
+    height: 8rem;
 }
 
 img {
     background-color: rgb(224, 219, 191);
-    height: 200px;
+    height: 100px;
     /* width: 200px; */
     
 }
@@ -83,11 +83,20 @@ margin: 0 auto;
     background-color: azure;
     color: black;
     display: flex;
+    /* centrer un unique élenet d'une boite */
+    align-items: center;
+    justify-content: center;
 }
 
 .flexbox ul {
     display: flex;
     border: dashed white 1px;
-    justify-content: center;
+    justify-content: space-around;
     
+}
+
+
+.img3 {
+    height: 300px;
+    width: 1000px;
 }
